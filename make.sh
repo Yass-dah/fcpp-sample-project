@@ -1,4 +1,3 @@
-rm -rf wasm-bin
 #!/bin/bash
 
 git submodule init
