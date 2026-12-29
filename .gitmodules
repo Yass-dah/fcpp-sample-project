@@ -1,5 +1,5 @@
 [submodule "fcpp"]
 	path = fcpp
-	branch = master
+	branch = infowin
 	url = https://github.com/Yass-dah/fcpp
 	
